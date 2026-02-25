@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Reyplace | Estrategia Digital Los Mochis</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header>
+        <div class="badge">📍 Los Mochis, Sinaloa | CP 81200</div>
+    </header>
+    <main class="hero">
+        <div class="brand-top">Reyplace</div>
+        <h1>Transforma tu Negocio en una <span class="highlight">Potencia Digital</span></h1>
+        <p class="description">
+            Estrategia comercial y logística internacional. Llevamos tu marca a Google Maps y Marketplace con la asesoría del <strong>Lic. Emmanuel Reyes A.</strong>
+        </p>
+        <a href="https://wa.me/526682523847?text=Hola%20Emmanuel,%20vengo%20de%20tu%20sitio%20web" class="btn-direct">🚀 Iniciar ahora</a>
+    </main>
+    <section class="portal-noticias">
+        <h3>📰 Portal de Negocios & Logística</h3>
+        <div id="news-container" class="news-grid"></div>
+    </section>
+    <footer>
+        <p>📧 soyreyplace@gmail.com | 🏠 Los Mochis, CP 81200</p>
+        <a href="https://www.facebook.com/share/1DnQTKd6hb/" target="_blank" style="color: #004A7C; font-weight: bold; text-decoration: none; display: block; margin-top: 10px;">Facebook Oficial</a>
+    </footer>
+    <div id="reybot-wrapper">
+        <div id="chat-window" class="hidden">
+            <div class="chat-header"><span>🤖 ReyBot - Reyplace AI</span><button onclick="toggleChat()">×</button></div>
+            <div id="chat-content"><div class="bot-msg">¡Hola! Soy ReyBot. ¿En qué código postal está tu negocio?</div></div>
+            <div class="chat-footer">
+                <input type="text" id="user-input" placeholder="Escribe tu CP...">
+                <button onclick="handleSendMessage()">✈️</button>
+            </div>
+        </div>
+        <div id="reybot-launcher" onclick="toggleChat()">
+            <div class="speech-bubble">¿Hablamos?</div>
+            <div class="reybot-avatar">🤖</div> 
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
